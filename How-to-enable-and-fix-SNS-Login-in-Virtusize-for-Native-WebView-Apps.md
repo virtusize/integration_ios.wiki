@@ -111,7 +111,7 @@ To fix and enable SNS login on the web version of Virtusize integration in your 
 
 ## Solution 2: Code implementation
 
-### Step 1: Execute the following JavaScript code on your WKWebView to enable SNS buttons in Virtusize
+### Step 1: Execute JavaScript code on your WKWebView to enable SNS buttons in Virtusize
 
 ```Swift
 yourWebView.evaluateJavaScript("window.virtusizeSNSEnabled = true;")
