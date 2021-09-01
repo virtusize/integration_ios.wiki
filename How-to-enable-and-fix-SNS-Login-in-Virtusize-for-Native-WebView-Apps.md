@@ -1,6 +1,7 @@
-## The Cause
+Opening popup window links such as Facebook Login, Google Login, etc. doesn't work because the iOS WKWebView blocks them by default.
 
-Opening popup window links such as Facebook Login, Google Login, etc. doesn't work because the iOS WKWebView blocks them by default, so the SNS buttons are turned off when Virtusize is loaded on a WebView and you need to handle it by using the native Swift code. 
+So the SNS buttons are turned off when Virtusize is loaded on a WebView and you need to handle it by using the native Swift code. 
+
 You can either integrate the SDK or implement the code on your own to enable and fix the SNS Login in Virtusize:
 
 ## Solution 1: SDK integration
@@ -110,7 +111,7 @@ To fix and enable SNS login on the web version of Virtusize integration in your 
 
 ## Solution 2: Code implementation
 
-### Step 1: Execute a JavaScript code on your WKWebView to enable SNS buttons in Virtusize
+### Step 1: Execute the following JavaScript code on your WKWebView to enable SNS buttons in Virtusize
 
 ```Swift
 yourWebView.evaluateJavaScript("window.virtusizeSNSEnabled = true;")
