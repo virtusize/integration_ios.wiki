@@ -13,8 +13,6 @@ You can either integrate the SDK or implement the code on your own to enable and
 - Xcode 10.1+
 - Swift 5.0+
 
-If you'd like to continue using the older Version 1.x.x, refer to the branch [v1](https://github.com/virtusize/integration_ios/tree/v1).
-
 #### CocoaPods
 
 Install using the [CocoaPods](https://cocoapods.org) dependency manager. You can install it with the following command:
